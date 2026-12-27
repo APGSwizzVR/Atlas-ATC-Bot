@@ -1,10 +1,16 @@
 {
   "name": "atlas-atc-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Atlas FS Aviation ATC controller queue and frequency management bot",
   "type": "module",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js", "deploy": "node src/deploy-commands.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
   "engines": { "node": ">=20.11.0" },
-  "dependencies": { "better-sqlite3": "^11.8.1", "discord.js": "^14.19.3", "dotenv": "^16.4.7" }
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
 }
