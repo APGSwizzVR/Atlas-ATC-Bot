@@ -14,7 +14,7 @@ Only members with the configured Controller role can use `/claim` and `/end`.
 - Discord application and bot token
 - Enable **Server Members Intent** and **Guild Voice States** in the Developer Portal. Guilds intent is also required.
 - Invite with `bot` and `applications.commands` scopes.
-- Bot permissions: View Channels, Send Messages, Embed Links, Read Message History, and access to the configured voice/text channels. Grant **Set Voice Channel Status** if Discord exposes that permission in your server.
+- Bot permissions: View Channels, Send Messages, Embed Links, Read Message History, **Manage Channels**, and access to the configured voice/text channels. Grant **Set Voice Channel Status** as well. Manage Channels is required because the bot updates status without joining each controller's voice channel.
 
 ## Install
 1. Clone/download this repository.
