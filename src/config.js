@@ -15,5 +15,5 @@ export const config = Object.freeze({
   queueChannelId: process.env.QUEUE_CHANNEL_ID,
   onlineChannelId: process.env.ONLINE_ATC_CHANNEL_ID,
   disconnectGraceMs: 5 * 60 * 1000,
-  databasePath: process.env.DATABASE_PATH || './data/atlas-atc.sqlite'
+  databasePath: process.env.DATABASE_PATH || './data/atlas-atc.json'
 });
